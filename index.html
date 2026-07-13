@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mehr Muhammad Rafay — AI Automation & Full-Stack Engineer</title>
+<meta name="description" content="Portfolio of Mehr Muhammad Rafay — Software Engineer specializing in AI automation, RAG chatbots, computer vision and full-stack development.">
+<meta name="author" content="Mehr Muhammad Rafay">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Mehr Muhammad Rafay — AI Automation & Full-Stack Engineer">
+<meta property="og:description" content="Software Engineer building AI-powered pipelines — RAG chatbots, automated content systems and computer-vision applications running in production.">
+<meta property="og:image" content="assets/avatar.jpg">
+<meta name="theme-color" content="#05080f">
+
+<!-- Set theme before first paint to avoid a flash of the wrong theme -->
+<script>
+(function () {
+  var saved = localStorage.getItem('theme');
+  var theme = saved || (window.matchMedia('(prefers-color-scheme: light)').matches ? 'light' : 'dark');
+  document.documentElement.setAttribute('data-theme', theme);
+})();
+</script>
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%235B95FF'/%3E%3Cstop offset='1' stop-color='%2335D0C5'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='14' fill='%23070B14'/%3E%3Ctext x='32' y='44' font-family='monospace' font-size='34' font-weight='700' fill='url(%23g)' text-anchor='middle'%3ER%3C/text%3E%3C/svg%3E">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#about">Skip to content</a>
+<div id="progress" aria-hidden="true"></div>
+
+<!-- ================= NAV ================= -->
+<nav id="nav" aria-label="Main navigation">
+  <div class="container nav-inner">
+    <a class="logo" href="#top" aria-label="Back to top">
+      <span class="dot" aria-hidden="true"></span>rafay<span class="logo-accent">.dev</span>
+    </a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-right">
+      <button class="theme-btn" id="themeToggle" aria-label="Toggle light / dark theme">
+        <svg class="icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+        <svg class="icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
+      </button>
+      <a class="nav-cta" href="mailto:muhammadrafay9900@gmail.com">hire_me()</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================= HERO ================= -->
+<header id="top">
+  <canvas id="pipeline" aria-hidden="true"></canvas>
+  <div class="hero-fade" aria-hidden="true"></div>
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="badge-avail"><span class="led" aria-hidden="true"></span>Available for full-time roles &amp; freelance</span>
+      <span class="eyebrow">AI AUTOMATION · FULL-STACK · COMPUTER VISION</span>
+      <h1>Mehr Muhammad<br><span class="accent">Rafay</span></h1>
+      <p class="hero-sub">Software engineer who builds <strong>AI-powered pipelines</strong> — from RAG chatbots and automated content systems to computer-vision applications running in production.</p>
+      <div class="typed-line" aria-live="polite"><span class="prompt">$</span> <span id="typed"></span><span class="cursor-blink" aria-hidden="true"></span></div>
+      <div class="hero-actions">
+        <a class="btn btn-primary magnetic" href="#projects">
+          View my work
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+        <a class="btn btn-ghost magnetic" href="assets/rafay-cv.pdf" download="Muhammad-Rafay-CV.pdf">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3"/></svg>
+          Download CV
+        </a>
+      </div>
+      <div class="hero-stats">
+        <div class="stat"><div class="num" data-count="2">0<span>+</span></div><div class="lbl">Internships</div></div>
+        <div class="stat"><div class="num" data-count="6">0<span>+</span></div><div class="lbl">Certifications</div></div>
+        <div class="stat"><div class="num" data-count="10">0<span>+</span></div><div class="lbl">Projects &amp; workflows</div></div>
+        <div class="stat"><div class="num"><span class="plain">3.72</span></div><div class="lbl">CGPA / 4.00</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="avatar-frame" id="avatarFrame">
+        <span class="corner c-tl" aria-hidden="true"></span>
+        <span class="corner c-tr" aria-hidden="true"></span>
+        <span class="corner c-bl" aria-hidden="true"></span>
+        <span class="corner c-br" aria-hidden="true"></span>
+        <img src="assets/avatar.jpg" alt="Portrait of Mehr Muhammad Rafay" width="683" height="948">
+        <span class="av-tint" aria-hidden="true"></span>
+        <span class="av-scanlines" aria-hidden="true"></span>
+        <span class="av-scan" aria-hidden="true"></span>
+        <span class="av-sheen" aria-hidden="true"></span>
+      </div>
+      <div class="node-tag tag-1"><span class="led led-teal" aria-hidden="true"></span>rag_chatbot · running</div>
+      <div class="node-tag tag-2"><span class="led led-blue" aria-hidden="true"></span>n8n · 8 workflows</div>
+      <div class="node-tag tag-3"><span class="led led-amber" aria-hidden="true"></span>aws_ec2 · deployed</div>
+    </div>
+  </div>
+  <div class="scroll-hint" aria-hidden="true">SCROLL<span class="line"></span></div>
+</header>
+
+<!-- ================= TECH TICKER ================= -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <div class="marquee-group">
+      <span>Python</span><span>·</span><span>JavaScript</span><span>·</span><span>LangChain</span><span>·</span><span>RAG</span><span>·</span><span>n8n</span><span>·</span><span>AWS EC2</span><span>·</span><span>Docker</span><span>·</span><span>PostgreSQL</span><span>·</span><span>pgvector</span><span>·</span><span>OpenAI API</span><span>·</span><span>YOLO</span><span>·</span><span>OpenCV</span><span>·</span><span>Firebase</span><span>·</span><span>WordPress</span><span>·</span><span>Meta Graph API</span><span>·</span>
+    </div>
+    <div class="marquee-group">
+      <span>Python</span><span>·</span><span>JavaScript</span><span>·</span><span>LangChain</span><span>·</span><span>RAG</span><span>·</span><span>n8n</span><span>·</span><span>AWS EC2</span><span>·</span><span>Docker</span><span>·</span><span>PostgreSQL</span><span>·</span><span>pgvector</span><span>·</span><span>OpenAI API</span><span>·</span><span>YOLO</span><span>·</span><span>OpenCV</span><span>·</span><span>Firebase</span><span>·</span><span>WordPress</span><span>·</span><span>Meta Graph API</span><span>·</span>
+    </div>
+  </div>
+</div>
+
+<main>
+
+<!-- ================= ABOUT ================= -->
+<section id="about">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">01 // ABOUT</span>
+      <h2>Turning workflows into working software</h2>
+    </div>
+    <div class="about-grid">
+      <div class="terminal reveal" id="aboutTerminal">
+        <div class="term-bar">
+          <span class="t-dot d-red" aria-hidden="true"></span>
+          <span class="t-dot d-yellow" aria-hidden="true"></span>
+          <span class="t-dot d-green" aria-hidden="true"></span>
+          <span class="term-title">rafay@dev: ~/about</span>
+        </div>
+        <div class="term-body">
+          <div class="term-block">
+            <div class="term-cmd"><span class="prompt">$</span> <span class="cmd" data-cmd="whoami"></span><span class="term-caret" aria-hidden="true"></span></div>
+            <div class="term-out"><p>Software Engineering graduate from <strong>NUML Islamabad</strong> — hands-on across AI automation, cloud deployment and full-stack development.</p></div>
+          </div>
+          <div class="term-block">
+            <div class="term-cmd"><span class="prompt">$</span> <span class="cmd" data-cmd="current_role --show"></span><span class="term-caret" aria-hidden="true"></span></div>
+            <div class="term-out"><p>Software Engineer Intern @ <strong>Nexus Technologies</strong> — building AI-powered automation with n8n, AWS and Docker: a fully automated blogging platform and <strong>RayBot</strong>, a multi-tenant RAG chatbot on LangChain, PostgreSQL + pgvector and the OpenAI API.</p></div>
+          </div>
+          <div class="term-block">
+            <div class="term-cmd"><span class="prompt">$</span> <span class="cmd" data-cmd="history | grep 2024"></span><span class="term-caret" aria-hidden="true"></span></div>
+            <div class="term-out"><p><strong>National Institute of Electronics</strong> — computer-vision systems: object detection with YOLO, an automatic number-plate recognition system, and modernized production Android apps.</p></div>
+          </div>
+          <div class="term-block">
+            <div class="term-cmd"><span class="prompt">$</span> <span class="cmd" data-cmd="cat philosophy.txt"></span><span class="term-caret" aria-hidden="true"></span></div>
+            <div class="term-out"><p>"Take a messy manual process and make it <strong>run on its own</strong> — reliably, in the cloud, end to end."</p></div>
+          </div>
+          <div class="term-end"><span class="prompt">$</span> <span class="term-caret idle" aria-hidden="true"></span></div>
+        </div>
+      </div>
+      <div class="about-card card reveal">
+        <h3>// QUICK_FACTS</h3>
+        <div class="fact">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Based in <b>Islamabad, Pakistan</b></span>
+        </div>
+        <div class="fact">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+          <span><b>BS Software Engineering</b>, NUML · 2021–2025</span>
+        </div>
+        <div class="fact">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></svg>
+          <span>Software Engineer Intern @ <b>Nexus Technologies</b></span>
+        </div>
+        <div class="fact">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83"/></svg>
+          <span>Focus: <b>RAG · Automation · Computer Vision</b></span>
+        </div>
+        <div class="fact">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <span><b>Open</b> to full-time roles &amp; freelance work</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EXPERIENCE ================= -->
+<section id="experience">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">02 // EXPERIENCE</span>
+      <h2>Where I've shipped</h2>
+    </div>
+    <div class="timeline" id="timeline">
+      <span class="timeline-fill" aria-hidden="true"></span>
+      <div class="t-item reveal">
+        <div class="t-meta">MAR 2026 — PRESENT <span class="badge-now">CURRENT</span></div>
+        <h3>Software Engineer Intern</h3>
+        <div class="org">Nexus Technologies · Islamabad</div>
+        <div class="t-card card">
+          <ul>
+            <li>Provisioned and configured an AWS EC2 Ubuntu server, deploying n8n with Docker for production automation</li>
+            <li>Built an end-to-end pipeline that fetches news via API, filters fresh content, rewrites it with AI, generates images and auto-publishes to WordPress</li>
+            <li>Manage social profiles of an AI-automated blogging site via Meta Business Suite and the Meta Graph API</li>
+            <li>Developing a multi-tenant AI RAG chatbot with an admin panel using Python, LangChain, PostgreSQL + pgvector and the OpenAI API for seamless website integration</li>
+            <li>Implemented hybrid chat supporting both AI-generated responses and manual agent takeover</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">n8n</span><span class="chip">AWS EC2</span><span class="chip">Docker</span><span class="chip">LangChain</span><span class="chip">pgvector</span><span class="chip">OpenAI API</span><span class="chip">WordPress</span>
+          </div>
+        </div>
+      </div>
+      <div class="t-item reveal">
+        <div class="t-meta">JUL 2024 — AUG 2024</div>
+        <h3>Software Engineer Intern</h3>
+        <div class="org">National Institute of Electronics · Islamabad</div>
+        <div class="t-card card">
+          <ul>
+            <li>Developed an object detection &amp; recognition system using Python, YOLO (Ultralytics) and OpenCV</li>
+            <li>Built an Automatic Number Plate Recognition (ANPR) system with a Tkinter GUI and EasyOCR</li>
+            <li>Upgraded two Android applications to the latest Gradle and Android SDK, refactoring business logic and improving stability</li>
+            <li>Integrated Firebase for backend data storage and authentication</li>
+          </ul>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">YOLO</span><span class="chip">OpenCV</span><span class="chip">EasyOCR</span><span class="chip">Android</span><span class="chip">Firebase</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PROJECTS ================= -->
+<section id="projects">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">03 // PROJECTS</span>
+      <h2>Selected work</h2>
+      <p>Systems that run on their own — content pipelines, AI meeting tools and clean, focused web apps.</p>
+    </div>
+    <div class="proj-grid">
+      <article class="proj card featured reveal">
+        <div class="proj-top">
+          <div class="proj-icon">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg>
+          </div>
+          <span class="badge-flagship">FLAGSHIP</span>
+        </div>
+        <h3>RayBot</h3>
+        <div class="role">MULTI-TENANT AI RAG CHATBOT PLATFORM</div>
+        <p>A full-stack SaaS chatbot platform — <em>"every customer question, answered in seconds."</em> Multi-tenant backend with an admin dashboard: real-time analytics, live chat inbox, knowledge-base manager and customizable branding.</p>
+        <div class="feat-list">
+          <div class="feat">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6"/></svg>
+            Learns from PDFs, DOCX, TXT &amp; live APIs
+          </div>
+          <div class="feat">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            Hybrid AI + human agent takeover
+          </div>
+          <div class="feat">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            1-line embed — live in under 5 minutes
+          </div>
+        </div>
+        <div class="chips"><span class="chip">Python</span><span class="chip">LangChain</span><span class="chip">OpenAI API</span><span class="chip">PostgreSQL + pgvector</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Cloudflare Turnstile</span><span class="chip">Alembic</span><span class="chip">slowapi</span></div>
+        <div class="proj-links">
+          <a href="https://chatbot.nexus.pk/" target="_blank" rel="noopener">Live platform
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <span class="link-note">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            Internal &amp; testing use only — public registration is currently closed
+          </span>
+        </div>
+      </article>
+      <article class="proj card reveal">
+        <div class="proj-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="6" r="3"/><circle cx="19" cy="6" r="3"/><circle cx="12" cy="18" r="3"/><path d="M8 6h8M6.5 8.5 10 15.5M17.5 8.5 14 15.5"/></svg>
+        </div>
+        <h3>ROLA</h3>
+        <div class="role">AI-AUTOMATED BLOGGING PLATFORM</div>
+        <p>A WordPress blog that writes itself. n8n workflows fetch news, select fresh stories, rewrite them with AI, generate imagery and publish — then push to Facebook and Instagram automatically.</p>
+        <div class="chips"><span class="chip">n8n</span><span class="chip">WordPress</span><span class="chip">Meta Graph API</span><span class="chip">AI</span></div>
+        <div class="proj-links">
+          <a href="https://rola.pk/" target="_blank" rel="noopener">Website
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+          <a href="https://www.facebook.com/profile.php?id=61589549963577" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            Facebook
+          </a>
+          <a href="https://www.instagram.com/rola.pk" target="_blank" rel="noopener">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            Instagram
+          </a>
+        </div>
+      </article>
+      <article class="proj card reveal">
+        <div class="proj-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/><path d="M8 9h8M8 13h5"/></svg>
+        </div>
+        <h3>Smart Meeting Mind</h3>
+        <div class="role">FINAL YEAR PROJECT · AI MEETING PLATFORM</div>
+        <p>An AI-powered online meeting platform with real-time transcription, a context-aware meeting chatbot, collaborative whiteboard &amp; text editor, AI summaries and multilingual notes translation.</p>
+        <div class="chips"><span class="chip">JavaScript</span><span class="chip">Node.js</span><span class="chip">WebRTC</span><span class="chip">Socket.io</span><span class="chip">AI</span><span class="chip">Firebase</span></div>
+      </article>
+      <article class="proj card reveal">
+        <div class="proj-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20V10M18 20V4M6 20v-4"/></svg>
+        </div>
+        <h3>Weight Loss &amp; Calorie Calculator</h3>
+        <div class="role">RESPONSIVE WEB TOOL</div>
+        <p>A responsive calculator with macro targets, actionable tips and animated visuals — built lean with HTML, Tailwind CSS and vanilla JavaScript.</p>
+        <div class="chips"><span class="chip">HTML</span><span class="chip">Tailwind</span><span class="chip">JavaScript</span></div>
+        <div class="proj-links">
+          <a href="https://mehrmuhammadrafay.github.io/Weight-Loss-and-Calorie-Calculator/" target="_blank" rel="noopener">Live demo
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </article>
+      <article class="proj card reveal">
+        <div class="proj-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7V5a2 2 0 0 1 2-2h2M17 3h2a2 2 0 0 1 2 2v2M21 17v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2"/><rect x="7" y="9" width="10" height="6" rx="1"/></svg>
+        </div>
+        <h3>ANPR System</h3>
+        <div class="role">AUTOMATED NUMBER PLATE RECOGNITION</div>
+        <p>Computer-vision system that detects and reads vehicle number plates in real time — built with YOLO (Ultralytics), OpenCV and EasyOCR, wrapped in a Tkinter GUI with Firebase storage.</p>
+        <div class="chips"><span class="chip">YOLO</span><span class="chip">OpenCV</span><span class="chip">EasyOCR</span><span class="chip">Tkinter</span><span class="chip">Firebase</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CERTIFICATIONS ================= -->
+<section id="certifications">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">04 // CERTIFICATIONS</span>
+      <h2>Verified credentials</h2>
+      <p>Professional certificates from IBM, Meta and Vanderbilt — every one independently verifiable.</p>
+    </div>
+    <div class="cert-grid">
+      <article class="cert card reveal">
+        <div class="cert-top">
+          <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 15a7 7 0 1 0 0-14 7 7 0 0 0 0 14Z"/><path d="m8.2 13.9-1.7 8 5.5-3 5.5 3-1.7-8"/></svg></div>
+          <span class="cert-year">JUL 2023</span>
+        </div>
+        <h3>Full Stack Software Developer Professional Certificate</h3>
+        <div class="issuer">IBM · via Coursera</div>
+        <a href="https://www.credly.com/go/MPxHWLl6" target="_blank" rel="noopener">Verify on Credly
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </article>
+      <article class="cert card reveal">
+        <div class="cert-top">
+          <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a5 5 0 0 0-5 5v3a5 5 0 0 0 10 0V7a5 5 0 0 0-5-5Z"/><path d="M8 15c-3 1-5 3-5 5h18c0-2-2-4-5-5"/></svg></div>
+          <span class="cert-year">JUL 2023</span>
+        </div>
+        <h3>AI Engineering Professional Certificate (V2)</h3>
+        <div class="issuer">IBM · via Coursera</div>
+        <a href="https://www.credly.com/go/12JaMeS3" target="_blank" rel="noopener">Verify on Credly
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </article>
+      <article class="cert card reveal">
+        <div class="cert-top">
+          <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></div>
+          <span class="cert-year">JUL 2023</span>
+        </div>
+        <h3>Meta Android Developer Certificate</h3>
+        <div class="issuer">Meta · via Coursera</div>
+        <a href="https://www.credly.com/go/nrGKJYIO" target="_blank" rel="noopener">Verify on Credly
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </article>
+      <article class="cert card reveal">
+        <div class="cert-top">
+          <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/><path d="M18.4 5.6 16 8M8 16l-2.4 2.4M5.6 5.6 8 8M16 16l2.4 2.4"/></svg></div>
+          <span class="cert-year">JUL 2023</span>
+        </div>
+        <h3>Git and GitHub Essentials</h3>
+        <div class="issuer">IBM · via Coursera</div>
+        <a href="https://www.credly.com/go/OExEFePe" target="_blank" rel="noopener">Verify on Credly
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </article>
+      <article class="cert card reveal">
+        <div class="cert-top">
+          <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m5 8 6 6-6 6"/><path d="M13 20h8"/></svg></div>
+          <span class="cert-year">JUL 2023</span>
+        </div>
+        <h3>Prompt Engineering for ChatGPT</h3>
+        <div class="issuer">Vanderbilt University · via Coursera</div>
+        <a href="https://coursera.org/verify/9FF84NS6F3L5" target="_blank" rel="noopener">Verify on Coursera
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M7 7h10v10"/></svg></a>
+      </article>
+      <article class="cert card reveal">
+        <div class="cert-top">
+          <div class="cert-badge"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 17V7a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v10"/><path d="M2 17h20v2a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2v-2Z"/></svg></div>
+          <span class="cert-year">OCT 2022</span>
+        </div>
+        <h3>MERN Stack Developer</h3>
+        <div class="issuer">Professional Freelancing Training Program (PFTP)</div>
+        <span class="cred">Credential ID: B616851</span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SKILLS ================= -->
+<section id="skills">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="kicker">05 // SKILLS</span>
+      <h2>The toolbox</h2>
+    </div>
+    <div class="skill-grid">
+      <div class="skill-card card reveal">
+        <div class="sk-head">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m16 18 6-6-6-6M8 6l-6 6 6 6"/></svg>
+          <h3>Programming</h3>
+        </div>
+        <div class="sk-tags">
+          <span class="sk-tag">Python</span><span class="sk-tag">JavaScript</span><span class="sk-tag">C++</span><span class="sk-tag">HTML</span><span class="sk-tag">CSS</span>
+        </div>
+      </div>
+      <div class="skill-card card reveal">
+        <div class="sk-head">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 8V4H8"/><rect x="4" y="8" width="16" height="12" rx="2"/><path d="M2 14h2M20 14h2M15 13v2M9 13v2"/></svg>
+          <h3>AI &amp; Automation</h3>
+        </div>
+        <div class="sk-tags">
+          <span class="sk-tag">LangChain</span><span class="sk-tag">OpenAI API</span><span class="sk-tag">RAG</span><span class="sk-tag">pgvector</span><span class="sk-tag">YOLO</span><span class="sk-tag">OpenCV</span><span class="sk-tag">EasyOCR</span><span class="sk-tag">n8n</span>
+        </div>
+      </div>
+      <div class="skill-card card reveal">
+        <div class="sk-head">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.5 19H9a7 7 0 1 1 6.71-9h1.79a4.5 4.5 0 1 1 0 9Z"/></svg>
+          <h3>Cloud &amp; DevOps</h3>
+        </div>
+        <div class="sk-tags">
+          <span class="sk-tag">AWS EC2</span><span class="sk-tag">Docker</span><span class="sk-tag">Ubuntu Linux</span>
+        </div>
+      </div>
+      <div class="skill-card card reveal">
+        <div class="sk-head">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14a9 3 0 0 0 18 0V5"/><path d="M3 12a9 3 0 0 0 18 0"/></svg>
+          <h3>Databases</h3>
+        </div>
+        <div class="sk-tags">
+          <span class="sk-tag">PostgreSQL</span><span class="sk-tag">MySQL</span><span class="sk-tag">Firebase</span>
+        </div>
+      </div>
+      <div class="skill-card card reveal">
+        <div class="sk-head">
+          <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+          <h3>Tools</h3>
+        </div>
+        <div class="sk-tags">
+          <span class="sk-tag">Git</span><span class="sk-tag">GitHub</span><span class="sk-tag">Microsoft Office</span><span class="sk-tag">VS Code</span><span class="sk-tag">Cursor</span><span class="sk-tag">Claude Code</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONTACT ================= -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-wrap reveal">
+      <span class="eyebrow centered">06 // CONTACT</span>
+      <h2>Let's build something that runs itself</h2>
+      <p>Whether it's an AI automation pipeline, a RAG chatbot or a full-stack product — I'd love to hear about it. My inbox is open.</p>
+      <div class="contact-links">
+        <a class="c-link" href="mailto:muhammadrafay9900@gmail.com">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 5L2 7"/></svg>
+          muhammadrafay9900@gmail.com
+        </a>
+        <button class="c-link copy-btn" id="copyEmail" data-email="muhammadrafay9900@gmail.com" aria-label="Copy email address">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+          Copy
+        </button>
+        <a class="c-link" href="tel:+923330562559">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          +92 333 0562559
+        </a>
+        <a class="c-link" href="https://www.linkedin.com/in/mehr-muhammad-rafay-00b689274" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          LinkedIn
+        </a>
+        <a class="c-link" href="https://github.com/mehrmuhammadrafay" target="_blank" rel="noopener">
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+          GitHub
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container footer-inner">
+    <p>© <span id="year">2026</span> Mehr Muhammad Rafay. Designed &amp; built with intent.</p>
+    <p class="mono"><span class="status-label">status:</span> open_to_work <span class="led led-teal inline" aria-hidden="true"></span></p>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="Back to top">
+  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 15-6-6-6 6"/></svg>
+</button>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
