@@ -4,6 +4,8 @@ Personal portfolio of **Mehr Muhammad Rafay** — Software Engineer specializing
 
 Built with plain **HTML, CSS and JavaScript** — no frameworks, no build step, no dependencies.
 
+### 🌐 Live demo → [mehrmuhammadrafay.github.io/Portfolio](https://mehrmuhammadrafay.github.io/Portfolio/)
+
 ![Portfolio preview](assets/preview.png)
 
 ## ✨ Features
