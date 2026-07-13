@@ -37,13 +37,6 @@ No tooling needed — just open `index.html` in a browser, or serve the folder:
 npx serve .
 ```
 
-## 🌐 Deploy to GitHub Pages
-
-1. Push this folder to a GitHub repository
-2. Go to **Settings → Pages**
-3. Under *Build and deployment*, choose **Deploy from a branch**, select `main` and `/ (root)`
-4. The site goes live at `https://<username>.github.io/<repo>/`
-
 ## 🛠 Updating content
 
 | What | Where |
