@@ -199,7 +199,7 @@ const isCoarse     = window.matchMedia('(pointer: coarse)').matches;
     'deploy rag_chatbot --stack langchain+pgvector',
     'n8n run publish_pipeline --target wordpress',
     'python detect.py --model yolo --source camera',
-    'docker compose up -d --on aws-ec2'
+    'docker compose up -d --on aws-lightsail'
   ];
   const el = $('#typed');
   if (reduceMotion) { el.textContent = lines[0]; return; }
